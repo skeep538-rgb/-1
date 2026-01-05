@@ -1,0 +1,8 @@
+{
+  "name": "WEIGHT SAVER",
+  "description": "사용자 맞춤형 루틴 생성, 세트별 무게/횟수 조절, 휴식 타이머 및 AI 운동 코칭 기능을 제공하는 프리미엄 운동 기록 어플리케이션입니다.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
